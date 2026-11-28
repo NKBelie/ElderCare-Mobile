@@ -1,0 +1,80 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function publicRole(role) { return role in ['elder', 'familyMember']; }
+    function signedInElder(uid) {
+      return owner(uid)
+        && exists(/databases/$(database)/documents/users/$(uid))
+        && get(/databases/$(database)/documents/users/$(uid)).data.role == 'elder';
+    }
+
+    match /users/{uid} {
+      allow get: if owner(uid);
+      allow list: if false;
+      allow create: if owner(uid)
+        && request.resource.data.keys().hasAll([
+          'id', 'fullName', 'phoneNumber', 'email', 'role', 'status', 'createdAt'])
+        && request.resource.data.keys().hasOnly([
+          'id', 'fullName', 'phoneNumber', 'email', 'role', 'status',
+          'profileImageUrl', 'createdAt'])
+        && request.resource.data.id == uid
+        && request.resource.data.fullName is string
+        && request.resource.data.fullName.size() > 0
+        && request.resource.data.phoneNumber is string
+        && request.resource.data.phoneNumber.size() > 0
+        && request.resource.data.email == request.auth.token.email
+        && publicRole(request.resource.data.role)
+        && request.resource.data.status == 'active'
+        && request.resource.data.createdAt is timestamp
+        && request.resource.data.profileImageUrl == null;
+      allow update, delete: if false;
+    }
+
+    match /elder_profiles/{uid} {
+      allow get: if signedInElder(uid);
+      allow list: if false;
+      allow create: if signedInElder(uid)
+        && request.resource.data.userId == uid
+        && request.resource.data.onboardingType == 'independent'
+        && request.resource.data.onboardedByUserId == null
+        && request.resource.data.district is string
+        && request.resource.data.sector is string
+        && request.resource.data.createdAt is timestamp;
+      allow update: if signedInElder(uid)
+        && request.resource.data.userId == resource.data.userId
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.onboardingType == resource.data.onboardingType
+        && request.resource.data.onboardedByUserId == resource.data.onboardedByUserId;
+      allow delete: if false;
+    }
+
+    match /accessibility_settings/{uid} {
+      allow get: if owner(uid);
+      allow list: if false;
+      allow create, update: if owner(uid)
+        && request.resource.data.userId == uid
+        && request.resource.data.fontScale >= 1.0
+        && request.resource.data.fontScale <= 2.0;
+      allow delete: if false;
+    }
+
+    match /notification_preferences/{uid} {
+      allow get: if owner(uid);
+      allow list: if false;
+      allow create, update: if owner(uid)
+        && request.resource.data.userId == uid;
+      allow delete: if false;
+    }
+
+    // Deny everything not explicitly modeled above, including:
+    // family invitations, caregiver approval, check-in writes,
+    // automated alerts, visits and audit logs.
+    // Add feature-specific rules and emulator tests before enabling them.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
