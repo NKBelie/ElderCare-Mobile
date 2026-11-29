@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "71114877278",
+    "project_id": "eldercare-ca0d6",
+    "storage_bucket": "eldercare-ca0d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71114877278:android:1592110755052f2b2247cf",
+        "android_client_info": {
+          "package_name": "com.example.elder_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD94VpyTSr6bF9kVSoKstc4zP0pezVd41o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
