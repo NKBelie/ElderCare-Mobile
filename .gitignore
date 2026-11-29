@@ -70,3 +70,7 @@ functions/*.log
 android/key.properties
 *.jks
 *.keystore
+
+# Local AI agent skill files
+.agents/
+skills-lock.json
