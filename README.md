@@ -1,6 +1,7 @@
 # ElderCare Connect
 
-![ElderCare Connect Poster](assets/images/eldercare_poster.png)
+![ElderCare Connect Poster]
+
 
 ## Connecting generations through better care.
 
