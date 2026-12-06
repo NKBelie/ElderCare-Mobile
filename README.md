@@ -1,54 +1,106 @@
 # ElderCare Connect
 
-\<p align="center">   \<img src="assets/images/eldercare_poster.png" alt="ElderCare Connect - Connecting generations through better care" width="900"/> \</p>
+![ElderCare Connect Poster](assets/images/eldercare_poster.png)
 
-\<h1 align="center">ElderCare Connect\</h1>
+## Connecting generations through better care.
 
-\<p align="center">   \<strong>Connecting generations through better care.\</strong>   \<br/>   A mobile application designed to help elderly people in Rwanda stay connected with their families and caregivers through daily check-ins, care coordination, and support. \</p>
+ElderCare Connect is a Flutter mobile application designed to help elderly people in Rwanda stay connected with their families and caregivers through daily well-being check-ins, family connections, caregiver coordination, and support workflows.
 
-\<p align="center">   \<a href="[https://flutter.dev/](https://flutter.dev/)">\<img src="[https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter\&logoColor=white)" alt="Flutter"/>\</a>   \<a href="[https://dart.dev/](https://dart.dev/)">\<img src="[https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart&logoColor=white](https://img.shields.io/badge/Dart-3.x-0175C2?logo=dart\&logoColor=white)" alt="Dart"/>\</a>   \<a href="[https://firebase.google.com/](https://firebase.google.com/)">\<img src="[https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-Backend-FFCA28?logo=firebase\&logoColor=black)" alt="Firebase"/>\</a>   \<a href="[https://firebase.google.com/products/firestore](https://firebase.google.com/products/firestore)">\<img src="[https://img.shields.io/badge/Cloud-Firestore-FFCA28?logo=firebase&logoColor=black](https://img.shields.io/badge/Cloud-Firestore-FFCA28?logo=firebase\&logoColor=black)" alt="Cloud Firestore"/>\</a>   \<a href="[https://github.com/NKBelie/ElderCare-Mobile](https://github.com/NKBelie/ElderCare-Mobile)">\<img src="[https://img.shields.io/badge/Platform-Android%20%7C%20iOS-34A853](https://img.shields.io/badge/Platform-Android%20%7C%20iOS-34A853)" alt="Platforms"/>\</a> \</p>
+<p align="center">
+  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+  ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+  ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+  ![Firestore](https://img.shields.io/badge/Cloud_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+</p>
 
-\<p align="center">   \<a href="#features">Features\</a> •   \<a href="#screenshots">Screenshots\</a> •   \<a href="#technology-stack">Technology\</a> •   \<a href="#architecture">Architecture\</a> •   \<a href="#installation-and-setup">Installation\</a> •   \<a href="#download">Download\</a> \</p>
+<p align="center">
+  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+  ![Android](https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white)
+</p>
+
+[Features](#features) • [Demo](#application-demo) • [Screenshots](#screenshots) • [Technology](#technology-stack) • [Architecture](#architecture) • [Installation](#installation-and-setup) • [Download](#download)
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Problem Statement](#problem-statement)
+- [Our Mission](#our-mission)
+- [Application Demo](#application-demo)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Technology Stack](#technology-stack)
+- [Architecture](#architecture)
+- [Project Structure](#project-structure)
+- [Installation and Setup](#installation-and-setup)
+- [Firebase Configuration](#firebase-configuration)
+- [Download](#download)
+- [Testing and Quality Assurance](#testing-and-quality-assurance)
+- [Security and Privacy](#security-and-privacy)
+- [Future Improvements](#future-improvements)
+- [Author](#author)
 
 ---
 
 ## Overview
 
-ElderCare Connect is a Flutter-based mobile application developed to improve how elderly people receive support and stay connected with the people who care about them.
+ElderCare Connect is a mobile application developed to improve communication and coordination between elderly people, their family members, caregivers, and administrators.
 
-As families become increasingly busy and elderly people may need assistance with everyday activities, maintaining communication and coordinating care can become challenging.
+As families become increasingly busy, maintaining regular communication with elderly relatives and coordinating their care can become challenging. Elderly people may also need assistance with everyday activities, regular well-being checks, and access to reliable support.
 
-ElderCare Connect aims to address this challenge by bringing elderly users, family members, caregivers, and administrators into one coordinated platform.
+ElderCare Connect aims to address these challenges by bringing different participants in elderly care together through one mobile platform.
 
-The application provides role-based experiences, daily check-in interfaces, caregiver coordination screens, family connections, care schedules, and support workflows.
+The application provides role-based experiences for:
 
-### Our mission
+- **Elder:** Access to personal care-related features, check-ins, schedules, and emergency contacts.
+- **Family:** Tools for staying connected with elderly relatives and viewing their care-related information.
+- **Caregiver:** Interfaces for managing assigned elders, care plans, and visits.
+- **Administrator:** Management interfaces for users, caregivers, assignments, alerts, and reports.
 
-To make elderly care more connected, accessible, and coordinated by using mobile technology to bring families and caregivers closer to the people they support.
+## Problem Statement
 
-## Demo Video
+Elderly people may experience challenges related to isolation, limited access to assistance, and inconsistent communication with family members and caregivers.
 
-\<p align="center">   \<a href="YOUTUBE_DEMO_URL">     \<img src="[https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/hqdefault.jpg](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/hqdefault.jpg)" alt="Watch the ElderCare Connect application demonstration" width="720"/>   \</a> \</p>
+Families may also find it difficult to coordinate care, follow up on daily well-being, and keep track of caregiving activities.
 
-\<p align="center">   \<strong>\<a href="YOUTUBE_DEMO_URL">Watch the full ElderCare Connect demonstration on YouTube\</a>\</strong> \</p>
+ElderCare Connect is designed to support better communication and organized care coordination through accessible mobile technology.
 
-The demonstration will showcase:
+## Our Mission
 
-- Account registration and authentication.
-- Elder onboarding and profile setup.
-- Role-based dashboards.
-- Daily check-in workflows.
-- Family connections and caregiver coordination.
-- Caregiver visits and schedules.
-- Administrator management screens.
+To make elderly care more connected, accessible, and coordinated by bringing families and caregivers closer to the people they support.
 
-*Replace the YouTube placeholders with the actual video URL and video ID after publishing the demonstration.*
+---
+
+## Application Demo
+
+Watch the ElderCare Connect application demonstration:
+
+[![Watch ElderCare Connect Demo](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/hqdefault.jpg)](YOUTUBE_DEMO_URL)
+
+**[Watch the full demonstration on YouTube](YOUTUBE_DEMO_URL)**
+
+The demonstration will cover:
+
+1. User registration and authentication.
+2. Elder onboarding and profile setup.
+3. Role-based dashboards.
+4. Daily check-in workflows.
+5. Family connections.
+6. Caregiver coordination and visit management.
+7. Administrator management interfaces.
+
+*Replace `YOUTUBE_VIDEO_ID` and `YOUTUBE_DEMO_URL` with the actual video details after uploading the demonstration.*
+
+---
 
 ## Features
 
 ElderCare Connect is organized around four main user roles.
 
-### 1. Elder experience
+### 1. Elder Experience
 
 Designed with simplicity, accessibility, and ease of navigation in mind.
 
@@ -60,10 +112,11 @@ Designed with simplicity, accessibility, and ease of navigation in mind.
 - Family connection screens.
 - Caregiver information.
 - Caregiver approval screens.
-- Accessibility preferences.
-- Notifications and profile management.
+- Accessibility settings.
+- Notifications.
+- Profile management.
 
-### 2. Family experience
+### 2. Family Experience
 
 Helps family members stay informed and connected with elderly relatives.
 
@@ -75,9 +128,9 @@ Helps family members stay informed and connected with elderly relatives.
 - Notification preferences.
 - Family profile management.
 
-### 3. Caregiver experience
+### 3. Caregiver Experience
 
-Provides screens for organizing caregiver responsibilities and elderly support.
+Provides interfaces for organizing caregiving responsibilities and elderly support.
 
 - Caregiver dashboard.
 - Assigned elderly members.
@@ -90,7 +143,7 @@ Provides screens for organizing caregiver responsibilities and elderly support.
 - Caregiver profile.
 - Caregiver application and approval workflow.
 
-### 4. Administrator experience
+### 4. Administrator Experience
 
 Provides management interfaces for coordinating users and care operations.
 
@@ -104,7 +157,7 @@ Provides management interfaces for coordinating users and care operations.
 - Activity logs.
 - Reports.
 
-### 5. Accessibility and usability
+### 5. Accessibility and Usability
 
 The application emphasizes an elderly-friendly experience.
 
@@ -113,102 +166,108 @@ The application emphasizes an elderly-friendly experience.
 - Clear navigation.
 - Readable layouts and controls.
 - Consistent interface design.
-- A simple and recognizable visual identity.
+- Simple and recognizable visual identity.
 
-> **Implementation note:** The repository contains the screens, models, repositories, Firebase configuration, and backend function source code. Not every screen or workflow is fully connected to a production backend. Some currently use local or sample data. The availability of individual features must be verified in the running application.
+> **Implementation status:** The repository contains the application screens, models, repositories, Firebase configuration, and backend function source code. Not every screen or workflow is fully connected to a production backend. Some features currently use local or sample data. Feature availability must be verified in the running application.
 
 ---
 
 ## Screenshots
 
-The following screenshots will showcase the main application experiences.
+The screenshots below will showcase the main application experiences. Save actual screenshots from the running application in the `screenshots/` directory.
 
-\<p align="center">
-&#x20; \<strong>Authentication and onboarding\</strong>
-\</p>
+### Authentication and Onboarding
 
-\<p align="center">
-&#x20; \<img src="screenshots/login.png" width="30%" alt="Login screen"/>
-&#x20; \<img src="screenshots/register.png" width="30%" alt="Registration screen"/>
-&#x20; \<img src="screenshots/elder_onboarding.png" width="30%" alt="Elder onboarding"/>
-\</p>
+| Login | Registration | Elder Onboarding |
+|---|---|---|
+| ![Login](screenshots/login.png) | ![Registration](screenshots/register.png) | ![Onboarding](screenshots/elder_onboarding.png) |
 
-\<p align="center">
-&#x20; \<strong>Elder experience\</strong>
-\</p>
+### Elder Experience
 
-\<p align="center">   \<img src="screenshots/elder_dashboard.png" width="30%" alt="Elder dashboard"/>   \<img src="screenshots/elder_checkin.png" width="30%" alt="Elder check-in"/>   \<img src="screenshots/elder_profile.png" width="30%" alt="Elder profile"/> \</p>
+| Elder Dashboard | Daily Check-in | Elder Profile |
+|---|---|---|
+| ![Elder Dashboard](screenshots/elder_dashboard.png) | ![Elder Check-in](screenshots/elder_checkin.png) | ![Elder Profile](screenshots/elder_profile.png) |
 
-\<p align="center">   \<strong>Family and caregiver experience\</strong> \</p>
+### Family and Caregiver Experience
 
-\<p align="center">   \<img src="screenshots/family_dashboard.png" width="30%" alt="Family dashboard"/>   \<img src="screenshots/caregiver_dashboard.png" width="30%" alt="Caregiver dashboard"/>   \<img src="screenshots/caregiver_schedule.png" width="30%" alt="Caregiver schedule"/> \</p>
+| Family Dashboard | Caregiver Dashboard | Caregiver Schedule |
+|---|---|---|
+| ![Family Dashboard](screenshots/family_dashboard.png) | ![Caregiver Dashboard](screenshots/caregiver_dashboard.png) | ![Caregiver Schedule](screenshots/caregiver_schedule.png) |
 
-\<p align="center">
-&#x20; \<strong>Administrator experience\</strong>
-\</p>
+### Administrator Experience
 
-\<p align="center">
-&#x20; \<img src="screenshots/admin_dashboard.png" width="30%" alt="Administrator dashboard"/>
-&#x20; \<img src="screenshots/admin_users.png" width="30%" alt="Administrator user management"/>
-&#x20; \<img src="screenshots/admin_assignments.png" width="30%" alt="Caregiver assignment management"/>
-\</p>
-
-*Screenshots should be captured from the actual running application and saved in the `screenshots/` directory using the filenames shown above. Remove any entries for screens not yet captured.*
+| Administrator Dashboard | User Management | Caregiver Assignments |
+|---|---|---|
+| ![Admin Dashboard](screenshots/admin_dashboard.png) | ![Admin Users](screenshots/admin_users.png) | ![Admin Assignments](screenshots/admin_assignments.png) |
 
 ---
 
 ## Technology Stack
 
-ElderCare Connect uses Flutter for the mobile application and Firebase for authentication, cloud data, and backend functionality.
+ElderCare Connect uses Flutter for mobile development and Firebase for backend services.
 
-| Technology               | Purpose                               |
-| ------------------------ | ------------------------------------- |
-| Flutter                  | Cross-platform application framework  |
-| Dart                     | Main programming language             |
-| Material 3               | Application UI components and theming |
-| Firebase Authentication  | User authentication                   |
-| Cloud Firestore          | NoSQL cloud database                  |
-| Firebase Cloud Functions | Backend application functions         |
-| Firestore Security Rules | Database access control               |
-| Node.js                  | Cloud Functions runtime               |
-| npm                      | Backend dependency management         |
-| Git                      | Version control                       |
-| GitHub                   | Source code hosting and collaboration |
+### Mobile Application
 
-### Design system
+| Technology | Logo | Purpose |
+|---|---|---|
+| Flutter | ![Flutter](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg) | Cross-platform application development |
+| Dart | ![Dart](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg) | Main programming language |
+| Material Design 3 | ![Material Design](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg) | UI components and application theming |
 
-The application uses a consistent visual identity:
+### Backend and Database
 
-| Design element   | Value                        |
-| ---------------- | ---------------------------- |
-| Primary color    | `#087F70`                    |
-| Background color | `#F7F9FA`                    |
-| Card surfaces    | White                        |
-| UI style         | Material Design 3            |
-| Design priority  | Accessibility and simplicity |
+| Technology | Logo | Purpose |
+|---|---|---|
+| Firebase | ![Firebase](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg) | Backend platform |
+| Firebase Authentication | ![Firebase](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg) | User authentication |
+| Cloud Firestore | ![Firestore](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg) | NoSQL cloud database |
+| Firebase Cloud Functions | ![Firebase](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg) | Server-side application functions |
+| Node.js | ![Node.js](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg) | Cloud Functions runtime |
+
+### Development Tools
+
+| Tool | Logo | Purpose |
+|---|---|---|
+| Git | ![Git](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg) | Version control |
+| GitHub | ![GitHub](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg) | Source code hosting |
+| Android Studio | ![Android Studio](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg) | Android development and testing |
+| Visual Studio Code | ![VS Code](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg) | Code editor |
+| npm | ![npm](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg) | Node.js dependency management |
+
+### Design System
+
+The application follows a consistent visual identity.
+
+| Design Element | Value |
+|---|---|
+| Primary color | `#087F70` |
+| Background color | `#F7F9FA` |
+| Card surfaces | White |
+| UI system | Material Design 3 |
+| Design priority | Accessibility and simplicity |
 
 ---
 
 ## Architecture
 
-ElderCare Connect uses a layered project organization to separate presentation, application logic, data access, and backend functionality.
+ElderCare Connect follows a layered project organization that separates presentation, application logic, data access, and backend functionality.
 
-### Application layers
+### Application Layers
 
-| Layer        | Responsibility                              |
-| ------------ | ------------------------------------------- |
-| Presentation | Flutter screens and user interfaces         |
-| Models       | Application entities and data structures    |
-| Repositories | Firestore data access and persistence       |
-| Services     | Authentication and application services     |
-| Utilities    | Shared data conversion and helper functions |
-| Backend      | Firebase Cloud Functions and security rules |
+| Layer | Responsibility |
+|---|---|
+| Presentation | Flutter screens and user interfaces |
+| Models | Application entities and data structures |
+| Repositories | Firestore data access and persistence |
+| Services | Authentication and application services |
+| Utilities | Shared data conversion and helper functions |
+| Backend | Firebase Cloud Functions and security rules |
 
-### Architecture diagram
+### Architecture Diagram
 
 ```mermaid
 flowchart TD
-    A[User]
+    A[Application Users]
     B[Flutter Application]
     C[Role-Based Screens]
     D[Models]
@@ -231,20 +290,16 @@ flowchart TD
     I --> H
 ```
 
-### Data flow
+### How the Application Works
 
-1. A user interacts with the Flutter application.
+1. Users interact with the Flutter application.
 2. The application presents the appropriate role-based screens.
-3. Models represent the data used by the application.
-4. Repositories handle data access.
+3. Models represent the data used throughout the application.
+4. Repositories manage data access.
 5. Services coordinate application operations such as authentication.
 6. Firebase provides cloud authentication and database services.
-7. Security rules control access to Firestore documents.
+7. Firestore security rules define access permissions.
 8. Cloud Functions provide server-side workflows.
-
-### Project organization
-
-The application source code is organized into feature-specific screens and reusable data layers.
 
 ---
 
@@ -253,8 +308,8 @@ The application source code is organized into feature-specific screens and reusa
 ```text
 ElderCare-Mobile/
 │
-├── android/                     # Android application configuration
-├── ios/                         # iOS application configuration
+├── android/                     # Android platform configuration
+├── ios/                         # iOS platform configuration
 ├── linux/                       # Linux platform configuration
 ├── macos/                       # macOS platform configuration
 ├── web/                         # Web platform configuration
@@ -268,7 +323,7 @@ ElderCare-Mobile/
 │   └── package-lock.json
 │
 ├── scripts/
-│   └── bootstrap_admin.js       # Administrator provisioning script
+│   └── bootstrap_admin.js       # Administrator provisioning
 │
 ├── lib/
 │   ├── models/                  # Application data models
@@ -280,7 +335,7 @@ ElderCare-Mobile/
 │   │   ├── elder/               # Elder screens
 │   │   ├── family/              # Family screens
 │   │   ├── onboarding/          # Onboarding screens
-│   │   └── shared/              # Shared application screens
+│   │   └── shared/              # Shared screens
 │   ├── services/                # Application services
 │   ├── utils/                   # Shared utilities
 │   ├── firebase_options.dart   # FlutterFire configuration
@@ -291,7 +346,7 @@ ElderCare-Mobile/
 ├── firebase.json                # Firebase configuration
 ├── firestore.rules              # Firestore security rules
 ├── pubspec.yaml                 # Flutter dependencies
-├── pubspec.lock                 # Locked Flutter dependencies
+├── pubspec.lock                 # Locked dependencies
 ├── analysis_options.yaml        # Dart analysis configuration
 ├── .gitignore                   # Git exclusions
 └── README.md
@@ -301,34 +356,34 @@ ElderCare-Mobile/
 
 ## Installation and Setup
 
-Follow these steps to set up ElderCare Connect on your development machine.
+Follow these instructions to set up ElderCare Connect on your development machine.
 
 ### Prerequisites
 
-Install the following tools:
+Install the following:
 
 - Flutter SDK.
 - Dart SDK (included with Flutter).
 - Android Studio or Visual Studio Code.
 - Android SDK.
 - Android emulator or physical Android device.
-- Node.js and npm for Firebase Cloud Functions.
+- Node.js and npm for Cloud Functions.
 - Firebase CLI.
 - Access to the configured Firebase project.
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/NKBelie/ElderCare-Mobile.git
 ```
 
-Navigate into the project:
+Navigate into the project directory:
 
 ```bash
 cd ElderCare-Mobile
 ```
 
-### 2. Check your Flutter installation
+### 2. Verify Flutter Installation
 
 ```bash
 flutter doctor
@@ -336,7 +391,7 @@ flutter doctor
 
 Resolve any required environment issues before continuing.
 
-### 3. Install Flutter dependencies
+### 3. Install Flutter Dependencies
 
 ```bash
 flutter pub get
@@ -344,19 +399,17 @@ flutter pub get
 
 ### 4. Configure Firebase
 
-ElderCare Connect uses Firebase services.
-
-The repository contains FlutterFire configuration and Android Firebase configuration files.
-
 The configured Firebase project ID is:
 
 ```text
 eldercare-ca0d6
 ```
 
+The repository includes FlutterFire configuration and Android Firebase configuration.
+
 You must have access to the Firebase project to use its services.
 
-Install the Firebase CLI:
+Install Firebase CLI:
 
 ```bash
 npm install -g firebase-tools
@@ -368,19 +421,21 @@ Authenticate:
 firebase login
 ```
 
-If you are configuring a different Firebase project, install FlutterFire CLI and regenerate the platform configuration:
+If you are configuring a different Firebase project, install FlutterFire CLI:
 
 ```bash
 dart pub global activate flutterfire_cli
 ```
 
+Generate configuration for your own Firebase project:
+
 ```bash
 flutterfire configure --project=YOUR_FIREBASE_PROJECT_ID
 ```
 
-Do not replace the existing configuration unless you intend to use a different Firebase project.
+Do not regenerate the existing configuration unless you intend to use a different Firebase project.
 
-### 5. Install Cloud Functions dependencies
+### 5. Install Cloud Functions Dependencies
 
 From the project root:
 
@@ -395,9 +450,9 @@ Return to the root directory:
 cd ..
 ```
 
-### 6. Run the application
+### 6. Run the Application
 
-Check connected devices:
+Check available devices:
 
 ```bash
 flutter devices
@@ -409,19 +464,19 @@ Start ElderCare Connect:
 flutter run
 ```
 
-### 7. Run static analysis
+### 7. Run Static Analysis
 
 ```bash
 flutter analyze
 ```
 
-### 8. Format the source code
+### 8. Format Dart Source Code
 
 ```bash
 dart format lib
 ```
 
-### 9. Run automated tests
+### 9. Run Automated Tests
 
 ```bash
 flutter test
@@ -429,11 +484,11 @@ flutter test
 
 ---
 
-## Firebase Backend
+## Firebase Configuration
 
 ElderCare Connect uses Firebase as its backend infrastructure.
 
-### Firebase services
+### Firebase Services
 
 **Firebase Authentication**
 
@@ -441,7 +496,7 @@ Provides the authentication infrastructure for application users.
 
 **Cloud Firestore**
 
-Stores application data using structured collections and documents.
+Stores application data using collections and documents.
 
 **Firebase Cloud Functions**
 
@@ -451,76 +506,86 @@ Provides server-side functionality, including caregiver account management and s
 
 Defines access permissions for Firestore data.
 
-### Cloud Functions deployment
+### Deploying Cloud Functions
 
-Before deploying, ensure that you have access to the correct Firebase project and have reviewed the functions and security configuration.
+Before deployment, make sure you have access to the correct Firebase project and have reviewed the function and security configuration.
 
-From the project root:
+Select the project:
 
 ```bash
 firebase use eldercare-ca0d6
 ```
 
-To deploy Cloud Functions:
+Install backend dependencies:
+
+```bash
+cd functions
+npm ci
+cd ..
+```
+
+Deploy Cloud Functions:
 
 ```bash
 firebase deploy --only functions
 ```
 
-To deploy Firestore rules:
+Deploy Firestore rules:
 
 ```bash
 firebase deploy --only firestore:rules
 ```
 
-> Do not deploy the current rules to a production environment without first reviewing and completing the required authorization rules for all application workflows. Deployment requires appropriate Firebase permissions.
+> **Important:** The current Firestore rules are a baseline and require further review and completion before production deployment. Do not deploy them to production without verifying authorization for every application workflow.
 
 ---
 
 ## Download
 
-\<p align="center">   \<a href="[https://github.com/NKBelie/ElderCare-Mobile/releases/latest](https://github.com/NKBelie/ElderCare-Mobile/releases/latest)">     \<img src="[https://img.shields.io/badge/Download-Android%20APK-087F70?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/Download-Android%20APK-087F70?style=for-the-badge\&logo=android\&logoColor=white)" alt="Download Android APK"/>   \</a> \</p>
+### Android Application
 
-The Android installation package will be published under GitHub Releases.
+[![Download Android APK](https://img.shields.io/badge/Download-Android_APK-087F70?style=for-the-badge&logo=android&logoColor=white)](https://github.com/NKBelie/ElderCare-Mobile/releases/latest)
 
-**Latest release:** [ElderCare Connect Releases](https://github.com/NKBelie/ElderCare-Mobile/releases)
+Download the latest Android package from:
 
-### Build an APK yourself
+**[ElderCare Connect — GitHub Releases](https://github.com/NKBelie/ElderCare-Mobile/releases)**
 
-To generate a release APK:
+### Build the APK Locally
+
+Generate a release APK:
 
 ```bash
 flutter build apk --release
 ```
 
-The generated APK will be located at:
+The generated file will be available at:
 
 ```text
 build/app/outputs/flutter-apk/app-release.apk
 ```
 
-For installation on a connected Android device:
+Install it on a connected Android device:
 
 ```bash
 flutter install
 ```
 
-*The release download will become available after the application has been tested and a versioned APK has been published.*
+The downloadable APK will become available after the tested `v1.0.0` release has been published.
 
 ---
 
 ## Testing and Quality Assurance
 
-The following commands are used to validate the Flutter project during development.
+The following commands help validate the Flutter project during development.
 
-| Check                   | Command                       |
-| ----------------------- | ----------------------------- |
-| Dependency installation | `flutter pub get`             |
-| Dart formatting         | `dart format lib`             |
-| Static analysis         | `flutter analyze`             |
-| Automated tests         | `flutter test`                |
-| Connected devices       | `flutter devices`             |
-| Android release build   | `flutter build apk --release` |
+| Check | Command |
+|---|---|
+| Install dependencies | `flutter pub get` |
+| Format Dart code | `dart format lib` |
+| Static analysis | `flutter analyze` |
+| Automated tests | `flutter test` |
+| Connected devices | `flutter devices` |
+| Build Android APK | `flutter build apk --release` |
 
 Testing should include:
 
@@ -529,7 +594,7 @@ Testing should include:
 - Elder check-in workflows.
 - Family and caregiver screens.
 - Firestore permissions.
-- Backend function behavior.
+- Cloud Functions behavior.
 - Android installation and device compatibility.
 
 Only verified test results should be reported as completed.
@@ -548,16 +613,14 @@ The repository includes:
 - Git ignore rules for sensitive local files.
 - Role-oriented application screens.
 
-### Security recommendations
+### Security Practices
 
 - Never commit passwords or private credentials.
 - Never publish Firebase service-account private keys.
 - Protect administrator provisioning credentials.
 - Review Firestore rules before production deployment.
 - Validate authorization on the backend, not only in the user interface.
-- Test that users cannot access records belonging to unauthorized users.
-
-The current Firestore rules are a baseline and require further review and completion before production use.
+- Ensure users cannot access records belonging to unauthorized users.
 
 ---
 
@@ -581,19 +644,23 @@ Planned areas for continued development include:
 
 **Belie NDAYISABA KAMARIZA**
 
-| Information    | Details                                                          |
-| -------------- | ---------------------------------------------------------------- |
-| University     | Adventist University of Central Africa (AUCA)                    |
-| Programme      | Bachelor of Science in Information Technology                    |
-| Specialization | Software Engineering                                             |
-| Student ID     | `27174`                                                          |
-| GitHub         | [@NKBelie](https://github.com/NKBelie)                           |
-| Project        | [ElderCare Connect](https://github.com/NKBelie/ElderCare-Mobile) |
+| Information | Details |
+|---|---|
+| University | Adventist University of Central Africa (AUCA) |
+| Programme | Bachelor of Science in Information Technology |
+| Specialization | Software Engineering |
+| Student ID | `27174` |
+| GitHub | [@NKBelie](https://github.com/NKBelie) |
+| Repository | [ElderCare-Mobile](https://github.com/NKBelie/ElderCare-Mobile) |
 
 ---
 
 ## Acknowledgements
 
-This project is developed as part of a mobile application capstone project, applying mobile software engineering, Firebase backend services, user-centered design, and accessibility principles to an important community need.
+ElderCare Connect is developed as part of a mobile application capstone project, applying mobile software engineering, Firebase backend services, user-centered design, and accessibility principles to an important community need.
 
-\<p align="center">   \<strong>ElderCare Connect\</strong>   \<br/>   Connecting generations through better care.   \<br/>\<br/>   Made with Flutter and Firebase. \</p>
+---
+
+**ElderCare Connect — Connecting generations through better care.**
+
+Made with Flutter and Firebase.
